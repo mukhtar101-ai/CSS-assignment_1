@@ -1,0 +1,58 @@
+.grid-container{
+    display: grid;
+    grid-template-rows: repeat(3 200px);
+    border: 1px solid #000000;
+    background-color: white;
+    border-radius: 20px;
+    row-gap: 5px;
+   
+
+    
+}
+
+.grid-item{
+    background-color: lightskyblue;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid black;
+    height: 100px;
+    border-radius: 30px;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+
+.grid-item:nth-child(1) {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    height: 50vh;
+    color: rgb(227, 61, 88) ;
+}
+
+.grid-item:nth-child(2) {
+     color: rgb(227, 61, 88) ;
+     width: 900px;
+     
+}
+
+.grid-item:nth-child(3) {
+     color: rgb(227, 61, 88) ;
+     width: 900px;
+   
+    
+    
+}
+.circle {
+  position: absolute;
+  height: 200px;
+  width: 200px;
+  top: auto;
+
+  border: 2px solid rgb(227, 61, 88) ;
+  border-radius: 50%;
+  }
+
+  .myself{
+   margin-left: 300px;  
+  }
